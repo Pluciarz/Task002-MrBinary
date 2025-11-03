@@ -10,5 +10,17 @@ namespace PanBinarny.Models
     {
         public FuelState Fuel {  get; init; }
         public Trip Trip { get; init; }
+
+        public CarState(FuelState fuel, Trip trip)
+        {
+            this.Fuel = fuel;
+            this.Trip = trip;
+        }
+
+        public void Refuel()
+        {
+            Fuel.MaxCapacityPB95();
+            Fuel.MaxCapacityLPG();
+        }
     }
 }
