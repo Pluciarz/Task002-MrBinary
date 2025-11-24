@@ -70,7 +70,7 @@ namespace PanBinarny
                 double morningPb = fuel.Pb95Level;
                 double morningLpg = fuel.LpgLevel;
 
-                if (!result.FirstDateLpgMorningBelow525.HasValue && morningLpg < LpgMorningCheckForTask4)
+                if (!result.FirstDateLpgMorningBelow525.HasValue && morningLpg <= LpgMorningCheckForTask4)
                 {
                     result.FirstDateLpgMorningBelow525 = trip.Date;
                 }
